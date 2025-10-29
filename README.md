@@ -1,3 +1,4 @@
+[![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/FHYTQeh4)
 # Trading Agents Framework — Lightweight Trading & Backtesting
 
 Trading Agents Framework (TAF) is a modular Python framework for backtesting and running trading strategies, including AI-driven agents. It helps you assemble a clean pipeline — data → indicators/features → agent → simulation/live → metrics — with minimal boilerplate and strong extensibility.
